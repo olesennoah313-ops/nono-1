@@ -1,25 +1,25 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id=",m/s/R?vq^xmtE71X^n5" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="fj#}$FwjK{*uGUJG5JXt"><field name="LEDS">`
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="et4l6x;x]V_9%;9NTL?{" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="tlw-Ef0Q!Xfk{,/;ngmL"><field name="LEDS">`
         # . . . # 
         # # . . # 
         # . # . # 
         # . . # # 
         # . . . #
-        `</field><next><block type="device_show_leds" id=";yuczI]wMse1nc8;,vWn"><field name="LEDS">`
+        `</field><next><block type="device_show_leds" id="gvIf9?n_,9%kQk?e4BG."><field name="LEDS">`
         . # # # . 
         # . . . # 
         # . . . # 
         # . . . # 
         . # # # .
-        `</field><next><block type="device_show_leds" id="Vq5Nv}0+,P.*$?dqs/ku"><field name="LEDS">`
+        `</field><next><block type="device_show_leds" id=";7_Y6g%pujSrI(QSc|-["><field name="LEDS">`
         . . # . . 
         . # . # . 
         . # # # . 
         . # . # . 
         . # . # .
-        `</field><next><block type="device_show_leds" id=")?.SE5?fsS)-#dhz{2Lj"><field name="LEDS">`
+        `</field><next><block type="device_show_leds" id="gNwP3os8RJF{Cbqd6546"><field name="LEDS">`
         . # . # . 
         . # . # . 
         . # # # . 
         . # . # . 
         . # . # .
-        `</field></block></next></block></next></block></next></block></statement></block><block type="device_forever" id="gD;FCBla;`.q-YQ-#,lv" x="255" y="0"></block></xml>
+        `</field></block></next></block></next></block></next></block></statement></block><block type="device_forever" id="nF[o.aX40t(1.):[dULO" x="255" y="0"></block></xml>
